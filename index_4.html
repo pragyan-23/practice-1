@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1 id="heading">Welcome <u>to</u>  world</h1>
+    <div id="res"></div> -->
+    <!-- <p class="para">Welcome</p>
+    <p class="para">WS</p>
+    <p class="para">IIP</p> -->
+    <!-- <h1>Welcome to ws</h1>
+    <h1 id="heading2">Welcome to IIP</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    </p> -->
+
+    <h3>Welcome</h3>
+    <h3>IIP</h3>
+    <h3>WS</h3>
+    <h3>Hello</h3>
+</body>
+<script>
+    // let headingElement = document.getElementById("heading")
+    // let resElement = document.getElementById("res")
+    // console.log(headingElement.innerHTML)
+    // console.log(headingElement.innerText)
+    // resElement.innerHTML = headingElement.innerHTML
+    // let pAllTag = document.getElementsByTagName("p")
+    // console.log(pAllTag[1].innerHTML)
+    // let pAllTag = document.getElementsByClassName("para")
+    // console.log(pAllTag)
+    // let headingElement = document.querySelector("h1")
+    // console.log(headingElement)
+    // let heading2Element = document.querySelector("#heading2")
+    // console.log(heading2Element)
+    let allHeading = document.querySelectorAll("h3")
+    allHeading.forEach((item,index)=>{
+        console.log(item.innerHTML)
+    })
+    console.log(allHeading)
+</script>
+</html>

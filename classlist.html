@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .activePara {
+            color: red;
+            font-size: 30px;
+            background-color: yellow;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <button id="css">CSS</button>
+    <button id="addClass">Add Class</button>
+    <button id="removeClass">Remove Class</button>
+    <button id="toggleClass">Toggle Class</button>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus distinctio expedita, beatae sunt illo explicabo sed debitis numquam, quisquam quos ex ipsam quae exercitationem ullam quod nesciunt rerum error accusamus.</p>
+</body>
+<script>
+    let btn1 = document.querySelector("#css")
+    let paraElement = document.querySelector("p")
+    btn1.addEventListener("click", ()=> {
+        paraElement.style.color = "red"
+        paraElement.style.backgroundColor = "yellow"
+    })
+    let btn2 = document.querySelector("#addClass")
+    btn2.addEventListener("click", ()=>{
+        paraElement.classList.add('activePara')
+    })
+    let btn3 = document.querySelector("#removeClass")
+     btn3.addEventListener("click", ()=>{
+        paraElement.classList.remove('activePara')
+    })
+    let btn4 = document.querySelector("#toggleClass")
+    btn4.addEventListener("click", ()=>{
+        paraElement.classList.toggle('activePara')
+    })
+</script>
+</html>
